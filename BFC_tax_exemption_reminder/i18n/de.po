@@ -1,0 +1,133 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* BFC_tax_exemption_reminder
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-10 07:25+0000\n"
+"PO-Revision-Date: 2025-12-10 07:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model,name:BFC_tax_exemption_reminder.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationseinstellungen"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model,name:BFC_tax_exemption_reminder.model_res_partner
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__issue_date_of_exemption
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_users__issue_date_of_exemption
+msgid "Date of Exemption"
+msgstr "Datum Freistellungsb."
+
+#. module: BFC_tax_exemption_reminder
+#. odoo-python
+#: code:addons/BFC_tax_exemption_reminder/models/purchase_order.py:0
+msgid ""
+"Dieser Lieferant verfügt über keine gültige Freistellungsbescheinigung. "
+"Bitte überprüfen Sie dies, bevor Sie fortfahren."
+msgstr ""
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__exemption_attachment
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_users__exemption_attachment
+msgid "Exemption Cerificate"
+msgstr "Freistellungsbescheinigung"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__exemption_avaliable
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_users__exemption_avaliable
+msgid "Exemption Available"
+msgstr "Freistellungsb. vorhanden"
+
+#. module: BFC_tax_exemption_reminder
+#. odoo-python
+#: code:addons/BFC_tax_exemption_reminder/models/res_partner.py:0
+#: model:ir.actions.server,name:BFC_tax_exemption_reminder.cron_exemption_expiry_reminder_ir_actions_server
+msgid "Exemption Certificate Expiry Reminder"
+msgstr "Freistellungsbescheinigung  AblaufErinnerung"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__exemption_required
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_users__exemption_required
+msgid "Exemption Required"
+msgstr "Freistellungsb. erforderlich"
+
+#. module: BFC_tax_exemption_reminder
+#: model_terms:ir.ui.view,arch_db:BFC_tax_exemption_reminder.res_config_settings_view_form_fsb_contacts
+msgid "Exemption certificate settings"
+msgstr "Freistellungsbescheinigung Einstellungen"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_config_settings__exemption_lead_days
+msgid "Exemption reminder lead days"
+msgstr "Freistellungsbescheinigung Erinnerungsvorlauftage"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_config_settings__exemption_responsible_user_id
+msgid "Exemption responsible user"
+msgstr "Freistellungsbescheinigung verantwortlicher Benutzer"
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__expiry_date_of_exemption
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_users__expiry_date_of_exemption
+msgid "Expiry of exemption"
+msgstr "Ablauf Freistellungsb."
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_purchase_order__id
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_config_settings__id
+#: model:ir.model.fields,field_description:BFC_tax_exemption_reminder.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: BFC_tax_exemption_reminder
+#: model:ir.model,name:BFC_tax_exemption_reminder.model_purchase_order
+msgid "Purchase Order"
+msgstr "Bestellung"
+
+#. module: BFC_tax_exemption_reminder
+#: model_terms:ir.ui.view,arch_db:BFC_tax_exemption_reminder.res_config_settings_view_form_fsb_contacts
+msgid "Reminder lead time (days)"
+msgstr "Erinnerungsfrist (Tage)"
+
+#. module: BFC_tax_exemption_reminder
+#: model_terms:ir.ui.view,arch_db:BFC_tax_exemption_reminder.res_config_settings_view_form_fsb_contacts
+msgid ""
+"Reminder settings for tax exemption certificates (Exemption certificat)."
+msgstr "Erinnerungseinstellungen für Steuerbefreiungsbescheinigungen (Exemption certificat)."
+
+#. module: BFC_tax_exemption_reminder
+#: model_terms:ir.ui.view,arch_db:BFC_tax_exemption_reminder.res_config_settings_view_form_fsb_contacts
+msgid "Responsible User"
+msgstr "Verantwortlicher Benutzer"
+
+#. module: BFC_tax_exemption_reminder
+#. odoo-python
+#: code:addons/BFC_tax_exemption_reminder/models/res_partner.py:0
+msgid "The tax exemption certificate for supplier %s will expire on %s."
+msgstr "Die Steuerbefreiungsbescheinigung für den Lieferanten %s läuft am %s ab."
+
+#. module: BFC_tax_exemption_reminder
+#. odoo-python
+#: code:addons/BFC_tax_exemption_reminder/models/purchase_order.py:0
+msgid "Warning"
+msgstr "Warnung"

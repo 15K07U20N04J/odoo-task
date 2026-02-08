@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_fsb_contacts" model="ir.ui.view">
+        <field name="name">res.config.settings.view.fsb.contacts</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='contacts_settings']/block[@name='contacts_setting_container']" position="inside">
+                <setting
+                    id="exemption_settings"
+                    string="Exemption certificate settings"
+                    help="Reminder settings for tax exemption certificates (Exemption certificat).">
+                    <div class="content-group mt16">
+                        <label for="exemption_lead_days" string="Reminder lead time (days)" class="o_light_label mr8"/>
+                        <field name="exemption_lead_days"/>
+                    </div>
+                    <div class="content-group">
+                        <label
+                            for="exemption_responsible_user_ids"
+                            string="Responsible User"
+                            class="o_light_label mr8"/>
+                        <field name="exemption_responsible_user_ids" widget="many2many_tags"/>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>
